@@ -1,0 +1,39 @@
+name: profile cards
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # daily
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/profile/**"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Render cards
+        env:
+          # Classic PAT with `repo` + `read:org` so private and org repos are counted.
+          # Falls back to GITHUB_TOKEN (public data only).
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python .github/profile/generate.py
+      - name: Commit if changed
+        run: |
+          git add -A assets stats README.md
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "chore: refresh profile cards"
+          git push
