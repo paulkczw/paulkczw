@@ -28,13 +28,13 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/stats-all-dark.svg"><img src="../assets/stats-all-light.svg" alt="GitHub stats all time" width="100%"></picture>
 
 <p align="center">
-<a href="all.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-all-active-dark.svg"><img src="../assets/chip-all-active-light.svg" alt="all time" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/all.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-all-active-dark.svg"><img src="../assets/chip-all-active-light.svg" alt="all time" width="13.2%"></picture></a>
 <a href="https://github.com/paulkczw#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2026-dark.svg"><img src="../assets/chip-2026-light.svg" alt="2026" width="13.2%"></picture></a>
-<a href="2025.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2025-dark.svg"><img src="../assets/chip-2025-light.svg" alt="2025" width="13.2%"></picture></a>
-<a href="2024.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2024-dark.svg"><img src="../assets/chip-2024-light.svg" alt="2024" width="13.2%"></picture></a>
-<a href="2023.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2023-dark.svg"><img src="../assets/chip-2023-light.svg" alt="2023" width="13.2%"></picture></a>
-<a href="2022.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2022-dark.svg"><img src="../assets/chip-2022-light.svg" alt="2022" width="13.2%"></picture></a>
-<a href="2021.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2021-dark.svg"><img src="../assets/chip-2021-light.svg" alt="2021" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2025.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2025-dark.svg"><img src="../assets/chip-2025-light.svg" alt="2025" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2024.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2024-dark.svg"><img src="../assets/chip-2024-light.svg" alt="2024" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2023.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2023-dark.svg"><img src="../assets/chip-2023-light.svg" alt="2023" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2022.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2022-dark.svg"><img src="../assets/chip-2022-light.svg" alt="2022" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2021.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/chip-2021-dark.svg"><img src="../assets/chip-2021-light.svg" alt="2021" width="13.2%"></picture></a>
 </p>
 <!-- stats:end -->
 

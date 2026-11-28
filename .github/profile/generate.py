@@ -886,10 +886,10 @@ def write_stats_block(d: dict) -> None:
 
     def page(key: str, in_stats_dir: bool) -> str:
         prefix = "../" if in_stats_dir else ""
-        def link(k: str) -> str:
+        def link(k: str) -> str:  # absolute: relative links aren't reliable on the profile page
             if k == current:
                 return f"{profile}#stats" if in_stats_dir else "#stats"
-            return f"{k}.md#stats" if in_stats_dir else f"stats/{k}.md#stats"
+            return f"{profile}/{CONFIG['user']}/blob/{CONFIG.get('branch', 'main')}/stats/{k}.md#stats"
         block = f"{start}\n{stats_block(d, key, prefix, link)}\n{end}"
         out = text[:i] + block + text[j:]
         if in_stats_dir:  # rebase the README's other relative asset paths

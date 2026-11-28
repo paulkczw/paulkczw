@@ -33,6 +33,9 @@ def link(md_dir: Path, target: str) -> str:
         return out_name(ROOT / "README.md").as_uri() + frag  # profile link -> local README
     if not target:
         return frag
+    m = re.match(r"https://github\.com/[^/]+/[^/]+/blob/[^/]+/(.+\.md)$", target)
+    if m:  # links into this repo -> local preview page
+        return out_name(ROOT / m[1]).as_uri() + frag
     if target.startswith(("http:", "https:", "mailto:")):
         return target + frag
     path = (md_dir / target).resolve()
