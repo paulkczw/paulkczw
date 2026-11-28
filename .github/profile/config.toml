@@ -1,0 +1,123 @@
+# Profile README config.
+# Everything here is hand-curated; generate.py adds live numbers from the GitHub API.
+# Nothing about private repos is published unless it is listed below.
+
+user = "paulkczw"
+host = "github"
+
+[about]
+# Rendered as neofetch-style key/value lines. "auto:*" values are filled in by the script.
+lines = [
+  ["Location", "Germany"],
+  ["OS",       "Fedora Linux"],
+  ["Shell",    "zsh"],
+  ["Focus",    "self-hosting · homelab tooling · dev tools"],
+  ["Stack",    "auto:stack"],
+  ["Uptime",   "auto:uptime"],
+  ["Repos",    "auto:repos"],
+  ["Followers","auto:followers"],
+]
+
+# "What am I working on right now". Private repos only show up if listed here.
+# status: building | maintaining | idea | paused
+now_sort = "pushed"   # "pushed" = most recently pushed first, "config" = order below
+
+[[now]]
+repo = "spot"
+desc = "Terminal-first pair programmer that keeps you at the keyboard"
+status = "building"
+
+[[now]]
+repo = "argus"
+desc = "Homelab panel to monitor & control self-hosted services across hosts"
+status = "building"
+
+[[now]]
+repo = "homelab-gitops"
+desc = "GitOps config that drives the argus homelab"
+status = "building"
+
+[[now]]
+repo = "investment-hub"
+desc = "Private aggregator for portfolio data, news & AI analysis"
+status = "building"
+
+[[now]]
+repo = "lecture-bingo"
+desc = "Lecture bingo with terms an AI pulls from the real slides, plus a quiz"
+status = "building"
+
+[[now]]
+repo = "obsidian-web-viewer"
+desc = "Read-only website for an Obsidian vault synced from Nextcloud"
+status = "maintaining"
+
+[[now]]
+repo = "fedora-setup"
+desc = "My Fedora KDE desktop as code: themes, widgets, KWin scripts, modules"
+status = "maintaining"
+
+[[now]]
+repo = "nc-caldav-extended"
+desc = "Nextcloud calendar mirror: shows when someone is busy, never what"
+status = "maintaining"
+
+[[now]]
+repo = "ha-button-card-templater"
+desc = "Home Assistant panel to edit & live-preview button-card templates"
+status = "maintaining"
+
+# Org tiles under the timeline (linked, tooltip on hover). Org description comes from
+# GitHub unless overridden. Only orgs shown publicly on your profile appear, unless show = true.
+# Keys: name, desc, role, url, show, hide
+[orgs.InkaruNET]
+show = true   # your membership is private on GitHub; drop this once it's public
+desc = "Minecraft network: core plugins, proxy & cloud tooling"
+
+[orgs.RediCloud]
+desc = "Cloud system to build & run your own Minecraft network"
+
+[orgs.CreatePointDE]
+desc = "Minecraft network core (Kotlin)"
+
+[orgs.cores-network]
+desc = "Network API (Kotlin)"
+
+[orgs.BkwittenGang]
+desc = "School project (TypeScript)"
+
+[stats]
+min_year_contributions = 20   # years below this get no card in the year dropdown
+
+[languages]
+exclude = ["HTML", "CSS", "QML", "Jupyter Notebook", "Dockerfile", "Makefile", "Batchfile", "Hack", "Starlark", "Procfile"]
+top = 6
+
+# Language timeline: your commits (own repos + every org you're in) per quarter,
+# split by each repo's language mix. Only aggregated numbers are published.
+[timeline]
+exclude_repos = ["paulkczw/gh-contribution-sync-repo", "paulkczw/paulkczw"]
+extra_repos = []          # e.g. ["someorg/repo"] for repos outside your orgs you contributed to
+top = 7                   # number of language lanes
+start = "auto"            # first quarter shown: "auto" = first quarter with commits, or e.g. "2022-01"
+
+# Hand-written eras shown above the timeline. Overlapping eras get stacked.
+[[timeline.eras]]
+from = "2021-02"
+to = "2022-06"
+label = "InkaruNET"
+
+[[timeline.eras]]
+from = "2022-07"
+to = "2024-06"
+label = "RediCloud"
+
+[[timeline.eras]]
+from = "2024-07"
+to = "2025-09"
+label = "side projects"
+
+[[timeline.eras]]
+from = "2025-07"
+to = "now"
+label = "homelab & dev tools"
