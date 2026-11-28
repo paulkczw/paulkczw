@@ -17,7 +17,6 @@
 
 <!-- orgs:start -->
 <p>
-<a href="https://github.com/InkaruNET" title="InkaruNET — Minecraft network: core plugins, proxy &amp; cloud tooling&#10;Active: 2021–2022"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-inkarunet-dark.svg"><img src="assets/org-inkarunet-light.svg" alt="InkaruNET" title="InkaruNET — Minecraft network: core plugins, proxy &amp; cloud tooling&#10;Active: 2021–2022" width="32.5%"></picture></a>
 <a href="https://github.com/RediCloud" title="RediCloud — Cloud system to build &amp; run your own Minecraft network&#10;Active: 2022–2024 (maintenance in 2026)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/org-redicloud-dark.svg"><img src="assets/org-redicloud-light.svg" alt="RediCloud" title="RediCloud — Cloud system to build &amp; run your own Minecraft network&#10;Active: 2022–2024 (maintenance in 2026)" width="32.5%"></picture></a>
 </p>
 <!-- orgs:end -->
