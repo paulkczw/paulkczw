@@ -5,6 +5,7 @@ on:
     - cron: "17 4 * * *"   # daily
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - ".github/profile/**"
       - ".github/workflows/profile.yml"
