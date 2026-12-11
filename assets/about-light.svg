@@ -51,7 +51,7 @@ text{font-family:'JetBrains Mono','SFMono-Regular',ui-monospace,Menlo,Consolas,'
 <text x="300" y="161" font-size="13" class="fade" style="animation-delay:0.43s"><tspan class="accent" font-weight="700">Focus</tspan><tspan x="396" class="text">self-hosting · homelab tooling · dev tools</tspan></text>
 <text x="300" y="182" font-size="13" class="fade" style="animation-delay:0.49s"><tspan class="accent" font-weight="700">Stack</tspan><tspan x="396" class="text">Python · TypeScript · Svelte · Kotlin</tspan></text>
 <text x="300" y="203" font-size="13" class="fade" style="animation-delay:0.55s"><tspan class="accent" font-weight="700">Uptime</tspan><tspan x="396" class="text">8y 2m on GitHub (since 2018)</tspan></text>
-<text x="300" y="224" font-size="13" class="fade" style="animation-delay:0.61s"><tspan class="accent" font-weight="700">Repos</tspan><tspan x="396" class="text">5 public · 27 private · 35 in 6 orgs</tspan></text>
+<text x="300" y="224" font-size="13" class="fade" style="animation-delay:0.61s"><tspan class="accent" font-weight="700">Repos</tspan><tspan x="396" class="text">6 public · 27 private · 35 in 6 orgs</tspan></text>
 <text x="300" y="245" font-size="13" class="fade" style="animation-delay:0.67s"><tspan class="accent" font-weight="700">Followers</tspan><tspan x="396" class="text">17</tspan></text>
 <rect x="300" y="262" width="22" height="12" rx="2" class="dim"/>
 <rect x="326" y="262" width="22" height="12" rx="2" class="red"/>
