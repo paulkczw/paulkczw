@@ -23,6 +23,11 @@ lines = [
 now_sort = "pushed"   # "pushed" = most recently pushed first, "config" = order below
 
 [[now]]
+repo = "cook-book"
+desc = ""
+status = "building"
+
+[[now]]
 repo = "spot"
 desc = "Terminal-first pair programmer that keeps you at the keyboard"
 status = "building"
