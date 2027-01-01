@@ -25,11 +25,11 @@
 <!-- stats:start -->
 <a name="stats"></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-2026-dark.svg"><img src="assets/stats-2026-light.svg" alt="GitHub stats 2026" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-2027-dark.svg"><img src="assets/stats-2027-light.svg" alt="GitHub stats 2027" width="100%"></picture>
 
 <p align="center">
 <a href="https://github.com/paulkczw/paulkczw/blob/main/stats/all.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-all-dark.svg"><img src="assets/chip-all-light.svg" alt="all time" width="13.2%"></picture></a>
-<a href="#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-2026-active-dark.svg"><img src="assets/chip-2026-active-light.svg" alt="2026" width="13.2%"></picture></a>
+<a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2026.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-2026-dark.svg"><img src="assets/chip-2026-light.svg" alt="2026" width="13.2%"></picture></a>
 <a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2025.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-2025-dark.svg"><img src="assets/chip-2025-light.svg" alt="2025" width="13.2%"></picture></a>
 <a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2024.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-2024-dark.svg"><img src="assets/chip-2024-light.svg" alt="2024" width="13.2%"></picture></a>
 <a href="https://github.com/paulkczw/paulkczw/blob/main/stats/2023.md#stats"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/chip-2023-dark.svg"><img src="assets/chip-2023-light.svg" alt="2023" width="13.2%"></picture></a>
